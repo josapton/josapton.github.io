@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://josapton.github.io/</loc>
+    <loc>https://josapton.com/</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://josapton.github.io/portfolio</loc>
+    <loc>https://josapton.com/portfolio</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://josapton.github.io/about</loc>
+    <loc>https://josapton.com/about</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://josapton.github.io/contact</loc>
+    <loc>https://josapton.com/contact</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
